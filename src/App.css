@@ -1,0 +1,66 @@
+/* Layout grid */
+.app-container{ min-height:100vh; display:flex; flex-direction:column }
+
+/* Nav */
+.nav-bar{ display:flex; justify-content:space-between; align-items:center; padding:14px 24px; background:var(--surface); box-shadow:0 2px 8px rgba(15,23,42,0.06); border-bottom:1px solid rgba(15,23,42,0.04) }
+.nav-bar a{ color: var(--text); margin-right:12px; text-decoration:none; font-weight:600 }
+.nav-left a{ font-size:18px; color:var(--accent) }
+.nav-right button{ margin-left:10px }
+
+/* Page grid with sidebar */
+.page-grid{ display:grid; grid-template-columns: 240px 1fr; gap:20px; padding:28px }
+.sidebar{ background:var(--panel); padding:18px; border-radius:12px; height:fit-content }
+.sidebar ul{ list-style:none; padding:0; margin:0 }
+.sidebar li{ margin-bottom:12px }
+.sidebar a{ color:var(--muted); text-decoration:none }
+
+/* Main content */
+main{ background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent); padding:20px; border-radius:12px }
+
+/* Cards */
+.card{ background:var(--panel); border-radius:12px; padding:18px; box-shadow: 0 8px 20px rgba(2,6,23,0.06); margin-bottom:16px }
+
+/* Buttons */
+button{ background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:white; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; font-weight:600 }
+button[disabled]{ opacity:0.6; cursor:default }
+
+/* Primary button specifically for forms (ensures good contrast) */
+.primary-btn{ background: linear-gradient(90deg, var(--accent-3), var(--accent-4)); color: #fff; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; font-weight:700 }
+.primary-btn:disabled{ opacity:0.6 }
+
+/* Forms */
+input[type="text"], input[type="email"], input[type="password"], select{ width:100%; padding:10px 12px; background:var(--surface); border:1px solid rgba(0,0,0,0.1); color:var(--text); border-radius:8px; margin:8px 0 }
+
+.auth-page, .login-container{ display:flex; gap:24px; align-items:stretch }
+
+/* Make form labels block level and visible */
+.auth-page form label{ display:block; margin-bottom:12px }
+.auth-page form .block-label{ display:block; font-size:14px; color:var(--muted); margin-bottom:6px }
+.auth-page .small{ margin-bottom:8px }
+
+/* Webinar list */
+.webinar-item{ display:flex; justify-content:space-between; align-items:center; padding:12px; background:rgba(255,255,255,0.02); border-radius:8px; margin-bottom:8px }
+
+/* Resource list */
+.resource-item{ display:flex; align-items:center; justify-content:space-between; padding:12px; border-radius:8px; background:rgba(255,255,255,0.02); margin-bottom:10px }
+
+/* Forms and accessibility */
+.error { color: var(--danger); margin-top:8px; font-weight:600 }
+
+input::placeholder { color: #888; }
+
+.muted{ color:var(--muted) }
+/* Player */
+.player-placeholder{ display:flex; gap:16px }
+.video-box{ flex:1; background:linear-gradient(180deg, rgba(12,18,35,0.6), rgba(6,10,20,0.6)); height:360px; border-radius:8px; display:flex; align-items:center; justify-content:center; color:var(--muted) }
+.player-sidebar{ width:260px }
+
+/* Utilities */
+.muted{ color:var(--muted) }
+.small{ font-size:13px }
+
+/* Responsive */
+@media (max-width:900px){
+  .page-grid{ grid-template-columns: 1fr; padding:16px }
+  .sidebar{ order:2 }
+}

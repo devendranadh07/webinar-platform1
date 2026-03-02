@@ -1,0 +1,38 @@
+.webinar-card {
+  background-color: var(--panel);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  border: 1px solid rgba(15,23,42,0.04);
+}
+
+.webinar-card .card-header{
+  padding: 14px 18px;
+}
+
+.webinar-card .card-body{
+  padding: 14px 18px;
+  background: transparent;
+}
+
+.webinar-card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.webinar-card p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+.webinar-card .register-btn{
+  background: linear-gradient(90deg, var(--accent), var(--accent-4));
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.webinar-card .register-btn:active{ transform: translateY(1px) }

@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  /* Light theme (Educational Webinar default) */
+  --bg: #fffafc;
+  --panel: #fff7fb;
+  --muted: #6b7280;
+  --accent: #FF6B6B; /* coral */
+  --accent-2: #FFD93D; /* yellow */
+  --accent-3: #4D96FF; /* blue */
+  --accent-4: #9B5DE5; /* purple */
+  --surface: #ffffff;
+  --success: #6BCB77;
+  --danger: #ef4444;
+  --glass: rgba(2,6,23,0.03);
+  --text: #0f1724;
+  --accent-gradient-start: #FF6B6B;
+  --accent-gradient-end: #9B5DE5;
+}
+
+/* Light theme overrides */
+:root[data-theme="light"]{
+  /* explicit light overrides (same as default) */
+  --bg: #fffafc;
+  --panel: #fff7fb;
+  --muted: #6b7280;
+  --accent: #FF6B6B;
+  --accent-2: #FFD93D;
+  --accent-3: #4D96FF;
+  --accent-4: #9B5DE5;
+  --surface: #ffffff;
+  --glass: rgba(2,6,23,0.03);
+  --text: #0f1724;
+  color-scheme: light;
+}
+
+/* Dark theme helpers when Tailwind's 'dark' class is present */
+.dark body{
+  background-color: #0f1724;
+  color: #e6eef8;
+}
+
+/* base text color */
+body { color: var(--text); }
+
+html,body,#root{
+  height:100%;
+}
+
+/* Global typography: use a legible system font stack for clarity */
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a{ color:var(--accent); }
+
+/* Utility */
+.container{ max-width:1100px; margin:0 auto; padding:24px }
+
+/* Headings */
+h1,h2,h3,h4{ color:var(--text); font-weight:600; margin:0 0 8px 0 }
+
+/* Cards and panels should use readable text color */
+.card, main, .sidebar, .login-card { color: var(--text); }
+
+/* Form placeholders and inputs */
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1 }
+input, textarea, select { color: var(--text); }
+
+/* Utility: ensure muted text stays readable on dark backgrounds */
+.muted { color: rgba(255,255,255,0.65) }
+
+/* Accessibility helpers */
+.sr-only{
+  position:absolute !important;
+  width:1px !important;
+  height:1px !important;
+  padding:0 !important;
+  margin:-1px !important;
+  overflow:hidden !important;
+  clip:rect(0,0,0,0) !important;
+  white-space:nowrap !important;
+  border:0 !important;
+}
